@@ -1,6 +1,6 @@
 # Neural Decoding of Cursor Position
 
-Probability, Project 2. Dylan J Boles and [teammate name].
+Probability, Project 2. Dylan J Boles
 
 This project predicts a monkey's 2D cursor position from the firing activity of
 neurons recorded in motor cortex, the same idea used in brain-computer
